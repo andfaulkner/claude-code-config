@@ -1,4 +1,5 @@
 # Custom spinner verbs
+Acquiring chaos emeralds
 Acquiring more Updog
 Adding more Claude Code spinnerVerbs
 Adding more cowbell
@@ -16,8 +17,10 @@ Beatmatching
 Beatmatching
 Befriending machine elves
 Betting against the Harlem Globetrotters
+Birdwatching
 Blaming height for failed v0
 Blasting Come and Get Your Love
+Blue-screen-of-death-ing
 Boiling 'em, mashing 'em, sticking 'em in a stew
 Boldly going where no one has gone before
 Bouldering
@@ -36,13 +39,17 @@ Catching falling stars
 Chalking up
 Chasing Jillian
 Chasing the dragon
+Checking walls of banana stand
 Chewing TripleDent Gum
 Chilling at base camp
 Choking Bart
+Claiming locations by putting flags on them
+Collecting 1-up mushrooms
 Compensating for something
 Consulting Dr. Nick
 Consulting the Council of Elrond
 Consulting the Marauder's Map
+Consuming ALL of the bacon
 Convincing Buzz he's a toy
 Crashing the Duff Beer blimp
 Crossfading
@@ -53,6 +60,7 @@ Delivering herring pie
 Deploying the Sardaukar
 Devising 12% of a plan
 Disappearing slowly into the hedge
+Dodging a blue shell
 Dodging angry forest crows
 Drinking Pan Galactic Gargle Blaster
 Dropping acid
@@ -65,6 +73,7 @@ Eating the rich
 Engaging Infinite Improbability Drive
 Engaging warp drive
 Escaping the fish tank
+Establishing a worker's state
 Establishing global communism
 Expanding consciousness
 Falling with Style
@@ -76,6 +85,7 @@ Ferociously taunting
 Fighting a land ware in Asia
 Finding a foothold
 Finding a shrubbery
+Finding yellow-crested warbler
 Flashing a v17
 Flying Bing Bong's wagon
 Flying dyno-ing
@@ -84,18 +94,22 @@ Forgetting to bring towel
 Free solo-ing El Capitan
 Freeing Turniphead from bushes
 Freezing enemies in carbonite
+Gathering power rings
 Glowsticking
 Going directly to jail
 Going in against a Sicilian when death is on the line
 Grudgingly admitting Janice was right about durian
+Guillotining the capital class
 Hailing on all frequencies
 Harvesting laugh energy
 Harvesting quality saffron
 Heel hooking
 Hitting the afters
+Hoisting on the petard
 Inquiring about what's under there
 Inserting the Babel Fish
 Jumping to hyperspace
+Keelhauling the bourgeoisie
 Listening to Barbie Girl unironically
 Listening to Marvin complain
 Looping the breakbeats
@@ -105,6 +119,8 @@ Making the Kessel Run in less than 12 parsecs
 Modulating the LFO
 Moving the castle
 Opening the doors of perception
+Organizing a general strike
+Organizing binder collection
 Passing Go
 Performing the Vulcan death pinch
 Pinning onion to belt
@@ -119,6 +135,7 @@ Pondering my orb
 Praying to The Claw
 Pressing the button that destroys everything
 Pressuring Brodie to rock climb
+Punching a Nazi
 Pushing the tempo
 Putting Mentos in Diet Coke
 Raising shields
@@ -159,8 +176,10 @@ Sleeping under a desk
 Smashing the patriarchy
 Smashing the state
 Smuggling Cuban cigars
-Spawning Uruk-hai
+Spawning Uruk-haiEa
+Specifically requesting that everyone have a good time
 Star party-ing
+Stealing Terry's yogourt
 Steaming hams
 Stepping on rakes
 Stickin it to the man
@@ -183,4 +202,5 @@ Waking up Jangles the Clown
 Walking into Mordor
 Walking without rhythm
 Waxing snowboards
+Whole-assing one thing
 Writing a coffee table book about coffee tables
