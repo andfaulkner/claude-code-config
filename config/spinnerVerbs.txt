@@ -1,4 +1,5 @@
 # Custom spinner verbs
+Abiding
 Acquiring chaos emeralds
 Acquiring more Updog
 Adding more Claude Code spinnerVerbs
@@ -7,15 +8,19 @@ Airbending
 Airing grievances
 Answering Logan's chenistry questions
 Answering Logan's fruit questions
+Apologizing for saying sorry too much
 Arriving precisely when meant to
 Asking the CEO on how to spell ICUP
 Autobelaying
 Avoiding Farmer Maggot
 Avoiding panic
 Awakening Calcifer
+Battling Stay Puft Marshmallow Man
+Beating Janice at laser tag
 Beatmatching
 Beatmatching
 Befriending machine elves
+Beheading the nobility
 Betting against the Harlem Globetrotters
 Birdwatching
 Blaming height for failed v0
@@ -31,10 +36,14 @@ Brewing something almost, but not quite, entirely unlike tea
 Brushing holds
 Bugging Mona to study
 Building a lightsaber
+Building dictatorship of the proletariat
 Building up a tolerance to iocane powder
+Burying treasure
 Caffeinating
 Calculating airspeed velocity of an unladen swallow
 Calculating worst-case scenarios
+Calling a parley
+Calling Houston
 Catching falling stars
 Chalking up
 Chasing Jillian
@@ -54,12 +63,16 @@ Convincing Buzz he's a toy
 Crashing the Duff Beer blimp
 Crossfading
 Crossing the sar-chasm
+Crossing the streams
 Cutting the midrange
 Debating Kirk vs Picard
 Delivering herring pie
 Deploying the Sardaukar
+Determining if it's Skrillex or a dial-up modem
 Devising 12% of a plan
 Disappearing slowly into the hedge
+Dishing tea
+DJing on a moving rickshaw
 Dodging a blue shell
 Dodging angry forest crows
 Drinking Pan Galactic Gargle Blaster
@@ -68,6 +81,7 @@ Dropping the bass
 Eating an entire block of cheese
 Eating éclairs out of the garbage
 Eating muffin top
+Eating Scooby snacks
 Eating second breakfast
 Eating the rich
 Engaging Infinite Improbability Drive
@@ -78,11 +92,13 @@ Establishing global communism
 Expanding consciousness
 Falling with Style
 Feeding logs to Calcifer
+Feeding Polly a cracker
 Feeding soot sprites
 Feeding the Sarlacc
 Fending off Rodents of Unusual Size
 Ferociously taunting
 Fighting a land ware in Asia
+Filling out TPS reports
 Finding a foothold
 Finding a shrubbery
 Finding yellow-crested warbler
@@ -97,27 +113,35 @@ Freezing enemies in carbonite
 Gathering power rings
 Glowsticking
 Going directly to jail
+Going home and rethinking life
 Going in against a Sicilian when death is on the line
 Grudgingly admitting Janice was right about durian
 Guillotining the capital class
 Hailing on all frequencies
 Harvesting laugh energy
 Harvesting quality saffron
+Hating on Nickelback
 Heel hooking
 Hitting the afters
 Hoisting on the petard
+Hoisting the Jolly Roger
+Incinerating Companion Cube
 Inquiring about what's under there
 Inserting the Babel Fish
+Installing flux capacitor
 Jumping to hyperspace
 Keelhauling the bourgeoisie
+Landing on free parking
 Listening to Barbie Girl unironically
 Listening to Marvin complain
 Looping the breakbeats
 Losing to Janice in Quirkle
 Mainlining coffee
+Making custom mosquito repellant
 Making the Kessel Run in less than 12 parsecs
 Modulating the LFO
 Moving the castle
+Nationalizing Tim Hortons
 Opening the doors of perception
 Organizing a general strike
 Organizing binder collection
@@ -140,12 +164,14 @@ Pushing the tempo
 Putting Mentos in Diet Coke
 Raising shields
 Raving
+Re-enacting the 1184 Erfurt latrine disaster
 Re-gifting a label maker
 Reading the sand-signs
 Reading theory
 Realizing those WERE the droids I was looking for
 Receiving call from the Jerk Store 
 Reciting Vogon poetry
+Redistributing surplus value
 Redlining the 303
 Refusing to let Rocket be captain
 Releasing the hounds
@@ -163,7 +189,9 @@ Scrubbing the Stink Spirit
 Searching for the princess in another castle
 Searching for the Shelbyville Lemon Tree 
 Seizing the means of production
+Selling death sticks
 Sending a v20
+Sending Janice weird DJ set
 Sending memories to Long Term
 Sending Mona camel pictures
 Serving Poo Poo Platter
@@ -173,6 +201,7 @@ Setting phasers to stun
 Shooting before asking questions
 Shouting Boo-urns
 Sleeping under a desk
+Smashing printer
 Smashing the patriarchy
 Smashing the state
 Smuggling Cuban cigars
@@ -185,21 +214,29 @@ Stepping on rakes
 Stickin it to the man
 Surfing the EAC 
 Surviving the fire swamp
+Swabbing the poop deck
 Swallowing swords
+Talking about Fight Club
 Taping up
 Tending Osono's counter
 Testing Tombo's propeller bike
 Throwing the Holy Hand Grenade
+Toproping
+Trading dancefloor kandi
 Trading kandi
+Training Australian war emus 
 Traversing the upside down
+Traversing the Upside Down
 Tying an American death triangle
 Undercooking fish
 Uniting the workers of the world
 Up-up-down-down-left-right-left-right-ing
 Updating the hitchhiker's guide
 Vibing
+Voting for Pedro
 Waking up Jangles the Clown
 Walking into Mordor
+Walking the plank
 Walking without rhythm
 Waxing snowboards
 Whole-assing one thing
