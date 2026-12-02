@@ -1,34 +1,39 @@
 # Custom spinner verbs
 Abiding
 Acquiring chaos emeralds
-Acquiring more Updog
+Acquiring more updog
 Adding more Claude Code spinnerVerbs
 Adding more cowbell
 Airbending
 Airing grievances
 Answering Logan's chenistry questions
 Answering Logan's fruit questions
+Answering Logan's rock questions
+Apologizing for party rocking
 Apologizing for saying sorry too much
 Arriving precisely when meant to
-Asking the CEO on how to spell ICUP
+Asking the CEO how to spell ICUP
 Autobelaying
 Avoiding Farmer Maggot
 Avoiding panic
 Awakening Calcifer
 Battling Stay Puft Marshmallow Man
 Beating Janice at laser tag
-Beatmatching
+Beating the final boss
 Beatmatching
 Befriending machine elves
 Beheading the nobility
+Being sexy and knowing it
 Betting against the Harlem Globetrotters
 Birdwatching
 Blaming height for failed v0
 Blasting Come and Get Your Love
+Blowing into the cartridge
 Blowing vowel-shaped smoke rings
 Blue-screen-of-death-ing
 Boiling 'em, mashing 'em, sticking 'em in a stew
 Boldly going where no one has gone before
+Boogieing
 Bouldering
 Bravely running away
 Breaking stone bricks
@@ -45,6 +50,7 @@ Calculating airspeed velocity of an unladen swallow
 Calculating worst-case scenarios
 Calling a parley
 Calling Houston
+Calling Mr. Raider, Mr. Wrong, and Mr. Vain
 Catching falling stars
 Chalking up
 Chasing Jillian
@@ -67,6 +73,7 @@ Crossing the sar-chasm
 Crossing the streams
 Cutting the midrange
 Debating Kirk vs Picard
+Defeating Ornstein and Smough
 Delivering herring pie
 Deploying the Sardaukar
 Determining if it's Skrillex or a dial-up modem
@@ -76,10 +83,12 @@ Dishing tea
 DJing on a moving rickshaw
 Dodging a blue shell
 Dodging angry forest crows
+Dodgin bullets
 Drinking Pan Galactic Gargle Blaster
 Dropping acid
 Dropping the bass
 Eating an entire block of cheese
+Eating Brave Sir Robin's minstrel and rejoicing
 Eating éclairs out of the garbage
 Eating muffin top
 Eating Scooby snacks
@@ -91,7 +100,7 @@ Escaping the fish tank
 Establishing a worker's state
 Establishing global communism
 Expanding consciousness
-Falling with Style
+Falling with style
 Feeding logs to Calcifer
 Feeding Polly a cracker
 Feeding soot sprites
@@ -100,6 +109,7 @@ Fending off Rodents of Unusual Size
 Ferociously taunting
 Fighting a land ware in Asia
 Filling out TPS reports
+Finally reaching the next campfire
 Finding a foothold
 Finding a shrubbery
 Finding yellow-crested warbler
@@ -108,6 +118,7 @@ Flying Bing Bong's wagon
 Flying dyno-ing
 Following the butterflies
 Following the white rabbit
+Following the yellow brick road
 Forgetting to bring towel
 Free solo-ing El Capitan
 Freeing Turniphead from bushes
@@ -128,6 +139,7 @@ Heel hooking
 Hitting the afters
 Hoisting on the petard
 Hoisting the Jolly Roger
+Ignoring the main behind the curtain
 Incinerating Companion Cube
 Inquiring about what's under there
 Inserting the Babel Fish
@@ -140,6 +152,7 @@ Listening to Marvin complain
 Looping the breakbeats
 Losing to Janice in Quirkle
 Mainlining coffee
+Making a Nazi play piano until they die
 Making custom mosquito repellant
 Making the Kessel Run in less than 12 parsecs
 Modulating the LFO
@@ -152,12 +165,14 @@ Passing Go
 Performing the Vulcan death pinch
 Pinning onion to belt
 Pitching the tent
+Planning funeral for Li'li Sebastian the mini-horse
 Playing 'Bean gym" with Jillian
 Playing "How do you escape the hugs?" with Jillian
 Playing Awesome Mix Vol. 1,
 Playing frisbee gold
 Playing nose flute
 PLUR-ing
+Podracing
 Pondering my orb
 Praying to The Claw
 Pressing the button that destroys everything
@@ -165,6 +180,7 @@ Pressuring Brodie to rock climb
 Punching a Nazi
 Pushing the tempo
 Putting Mentos in Diet Coke
+Putting someone yelling in jail, no trial, no nothing
 Raising shields
 Raving
 Re-enacting the 1184 Erfurt latrine disaster
@@ -182,15 +198,17 @@ Reticulating splines
 Rewinding VHS tapes
 Riding a sandworm
 Riding the Catbus
+Riding the rainbow to the stars
 Riding the Train of Thought
 Roasting s'mores
 Rolling a natural 20
+Sayin hip, hop, the hippie, the hippie to the hip, hip-hop, and you don't stop
 Running away and joining the circus
 Saying 'I am Groot' on repeat
 Saying 'Ni' on infinite repeat 
-Scratching
+Scratching records
 Scrubbing the Stink Spirit
-Searching for the princess in another castle
+Searching another castle for the princess
 Searching for the Shelbyville Lemon Tree 
 Seizing the means of production
 Selling death sticks
@@ -205,9 +223,10 @@ Setting phasers to stun
 Shooting before asking questions
 Shouting Boo-urns
 Sleeping under a desk
+Smashing capitalism
 Smashing printer
 Smashing the patriarchy
-Smashing the state
+Smashing the bourgeoisie state
 Smuggling Cuban cigars
 Spawning Uruk-haiEa
 Specifically requesting that everyone have a good time
@@ -222,11 +241,13 @@ Swabbing the poop deck
 Swallowing swords
 Talking about Fight Club
 Taping up
+Telling the kids that Grandma went to live on a farm
 Tending Osono's counter
 Testing Tombo's propeller bike
 Threatening to move to Norway
 Threatening to move to San Francisco
 Throwing the Holy Hand Grenade
+Tiring of these MFing snakes on this MFing plane
 Toproping
 Trading dancefloor kandi
 Trading kandi
@@ -235,14 +256,17 @@ Traversing the Upside Down
 Tying an American death triangle
 Undercooking fish
 Uniting the workers of the world
+Upjumpin the boogie
 Up-up-down-down-left-right-left-right-ing
 Updating the hitchhiker's guide
 Vibing
 Voting for Pedro
 Waking up Jangles the Clown
+Waking up when it's all over
 Walking into Mordor
 Walking the plank
 Walking without rhythm
 Waxing snowboards
 Whole-assing one thing
 Writing a coffee table book about coffee tables
+Yelling at cloud
