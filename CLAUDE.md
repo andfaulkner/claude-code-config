@@ -15,6 +15,7 @@ There is no README, package manager, lint, test, or build setup.
 
 - `python3 scripts/add-spinner-verbs.py`: append the verbs from `config/spinnerVerbs.txt` to `spinnerVerbs.verbs` in `~/.claude/settings.json`
 - `python3 scripts/add-spinner-verbs.py <path>`: do the same with a different verbs file
+- `python3 scripts/add-spinner-verbs.py --replace`: replace all existing spinner verbs with the ones from the config file (can combine with a custom path)
 
 The script is idempotent. It writes nothing when no verbs are new. Before writing, it backs up settings to `~/.claude/settings.json.bak.<timestamp>`.
 

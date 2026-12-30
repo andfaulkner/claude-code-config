@@ -33,13 +33,24 @@ def backup_settings(settings_path: Path) -> Path | None:
 
 
 def main():
-  if len(sys.argv) > 2:
-    print(f"Usage: python3 {sys.argv[0]} [optional-path-to-verbs-file]")
-    sys.exit(1)
+  import argparse
+
+  parser = argparse.ArgumentParser(
+    description="Merge spinner verbs into ~/.claude/settings.json"
+  )
+  parser.add_argument(
+    "verbs_file", nargs="?", default=None,
+    help="Path to a verbs file (default: config/spinnerVerbs.txt)"
+  )
+  parser.add_argument(
+    "--replace", action="store_true",
+    help="Replace all existing spinner verbs instead of appending"
+  )
+  args = parser.parse_args()
 
   input_path = (
-      Path(sys.argv[1]).expanduser()
-      if len(sys.argv) == 2
+      Path(args.verbs_file).expanduser()
+      if args.verbs_file
       else DEFAULT_VERBS_PATH
   )
 
@@ -59,6 +70,29 @@ def main():
 
   spinner_config = settings.setdefault("spinnerVerbs", {})
   spinner_config.setdefault("mode", "append")
+
+  if args.replace:
+    old_count = len(spinner_config.get("verbs", []))
+    unique_verbs = list(dict.fromkeys(new_verbs))
+
+    if spinner_config.get("verbs") == unique_verbs:
+      print("Verbs already match config. ~/.claude/settings.json was not modified.")
+      return
+
+    backup_path = backup_settings(SETTINGS_PATH)
+    if backup_path:
+      print(f"Backup saved to: {backup_path}")
+    else:
+      print("No existing settings.json found; creating a new one.")
+
+    spinner_config["verbs"] = unique_verbs
+    SETTINGS_PATH.write_text(json.dumps(settings, indent=2) + "\n", encoding="utf-8")
+
+    print(
+        f"Replaced {old_count} verb(s) with {len(unique_verbs)} from config."
+    )
+    return
+
   existing_verbs = spinner_config.setdefault("verbs", [])
 
   seen = set(existing_verbs)
@@ -68,7 +102,6 @@ def main():
     print("No new verbs to add. ~/.claude/settings.json was not modified.")
     return
 
-  # Backup right before writing changes
   backup_path = backup_settings(SETTINGS_PATH)
   if backup_path:
     print(f"Backup saved to: {backup_path}")
