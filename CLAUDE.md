@@ -4,8 +4,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Personal Claude Code configuration. The repo tracks two files:
+Personal Claude Code configuration. The repo tracks:
 
+- `ccc`: CLI entry point (run `./ccc --help` for subcommands)
 - `config/spinnerVerbs.txt`: the custom spinner-verb list
 - `scripts/add-spinner-verbs.py`: merges that list into `~/.claude/settings.json`
 
